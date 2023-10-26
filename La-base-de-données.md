@@ -21,5 +21,5 @@ https://data.ademe.fr/datasets/dpe-v2-logements-existants
 
 # Variables
 
-Les données collectées lors d'un DPE comprennent des informations sur la consommation d'énergie, les caractéristiques du bâtiment, son isolation, son système de chauffage, de refroidissement, de ventilation, et l'utilisation de l'eau chaude sanitaire. 
+Les données collectées lors d'un DPE comprennent des informations sur la consommation d'énergie, les caractéristiques du bâtiment, son isolation, son système de chauffage, de refroidissement, de ventilation, et l'utilisation de l'eau chaude sanitaire. Voici un tableau récapitulant toutes les variables utilisées dans ce projet : 
 
