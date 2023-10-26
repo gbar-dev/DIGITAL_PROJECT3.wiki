@@ -15,4 +15,6 @@ L'ADEME a évolué depuis sa création pour devenir un acteur dans la promotion 
 
 ## La collecte des DPE par l’ADEME
 
+Les données mises à disposition concernent les DPE établis à partir du 1er juillet 2021 sur des logements existants. Les données sont  brutes et saisies par les diagnostiqueurs. 
+
 # Variables
