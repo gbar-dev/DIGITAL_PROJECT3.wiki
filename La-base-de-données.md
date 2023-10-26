@@ -15,6 +15,11 @@ L'ADEME a évolué depuis sa création pour devenir un acteur dans la promotion 
 
 ## La collecte des DPE par l’ADEME
 
-Les données mises à disposition concernent les DPE établis à partir du 1er juillet 2021 sur des logements existants. Les données sont  brutes et saisies par les diagnostiqueurs. 
+Les données mises à disposition concernent les DPE établis à partir du 1er juillet 2021 sur des logements existants. Les données sont  brutes et saisies par les diagnostiqueurs immobiliers certifiés et indépendants. Ces professionnels sont mandatés pour inspecter un bâtiment et établir un DPE en utilisant les méthodologies et les outils approuvés par l'ADEME et les autorités locales. 
+
+https://data.ademe.fr/datasets/dpe-v2-logements-existants
 
 # Variables
+
+Les données collectées lors d'un DPE comprennent des informations sur la consommation d'énergie, les caractéristiques du bâtiment, son isolation, son système de chauffage, de refroidissement, de ventilation, et l'utilisation de l'eau chaude sanitaire. 
+
