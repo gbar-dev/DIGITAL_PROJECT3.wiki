@@ -13,5 +13,6 @@ L'ADEME a évolué depuis sa création pour devenir un acteur dans la promotion 
 
 4. De 2007 à 2022: L'ADEME devient un acteur dans la gestion des fonds pour la prévention des déchets et la production de chaleur renouvelable. Elle est chargée de gérer des programmes d'investissements d'avenir visant à accélérer la transition écologique. La COP 21 en 2015 consolide le rôle de l'ADEME dans la lutte contre les changements climatiques. L'agence s'adapte en intégrant la dimension sociale de la transition écologique et mobilise les citoyens pour construire un avenir durable et souhaitable.
 
+## La collecte des DPE par l’ADEME
 
 # Variables
