@@ -28,5 +28,6 @@ Les données collectées lors d'un DPE comprennent des informations sur la conso
 <img width="362" alt="Capture d'écran 2023-10-26 132641" src="https://github.com/PixelHearth/DIGITAL_PROJECT3/assets/146705502/1c1b5901-4831-466b-ac57-7afec062374c">
 <img width="362" alt="Capture d'écran 2023-10-26 132811" src="https://github.com/PixelHearth/DIGITAL_PROJECT3/assets/146705502/455a802b-638f-42fb-a4dd-036f85090acd">
 <img width="364" alt="Capture d'écran 2023-10-26 132947" src="https://github.com/PixelHearth/DIGITAL_PROJECT3/assets/146705502/8ec4334d-a178-4f80-b402-97a5c4104f1a">
+<img width="364" alt="image" src="https://github.com/PixelHearth/DIGITAL_PROJECT3/assets/146705502/da667f00-a1c7-4105-9a99-48beaf7a5fa6">
 
 
