@@ -23,11 +23,14 @@ https://data.ademe.fr/datasets/dpe-v2-logements-existants
 
 Les données collectées lors d'un DPE comprennent des informations sur la consommation d'énergie, les caractéristiques du bâtiment, son isolation, son système de chauffage, de refroidissement, de ventilation, et l'utilisation de l'eau chaude sanitaire. Voici un tableau récapitulant toutes les variables utilisées dans ce projet : 
 
+<img width="826" alt="Capture d’écran 2023-10-26 à 13 38 55" src="https://github.com/PixelHearth/DIGITAL_PROJECT3/assets/58561878/045b824e-1d07-452c-8d36-c4813334d471">
 
-<img width="392" alt="Capture d'écran 2023-10-26 132220" src="https://github.com/PixelHearth/DIGITAL_PROJECT3/assets/146705502/e73348ea-d8ec-4b4e-a003-29a5831a6010">
-<img width="362" alt="Capture d'écran 2023-10-26 132641" src="https://github.com/PixelHearth/DIGITAL_PROJECT3/assets/146705502/1c1b5901-4831-466b-ac57-7afec062374c">
-<img width="362" alt="Capture d'écran 2023-10-26 132811" src="https://github.com/PixelHearth/DIGITAL_PROJECT3/assets/146705502/455a802b-638f-42fb-a4dd-036f85090acd">
-<img width="364" alt="Capture d'écran 2023-10-26 132947" src="https://github.com/PixelHearth/DIGITAL_PROJECT3/assets/146705502/8ec4334d-a178-4f80-b402-97a5c4104f1a">
-<img width="364" alt="image" src="https://github.com/PixelHearth/DIGITAL_PROJECT3/assets/146705502/da667f00-a1c7-4105-9a99-48beaf7a5fa6">
+
+<img width="826" alt="Capture d’écran 2023-10-26 à 13 39 18" src="https://github.com/PixelHearth/DIGITAL_PROJECT3/assets/58561878/a9a597d0-26a5-4bd8-bfaf-6ff812a878d9">
+
+<img width="826" alt="Capture d’écran 2023-10-26 à 13 39 07" src="https://github.com/PixelHearth/DIGITAL_PROJECT3/assets/58561878/75b07c36-32a0-4f15-a017-21c1c5f76847">
+
+
+<img width="826" alt="Capture d’écran 2023-10-26 à 13 39 27" src="https://github.com/PixelHearth/DIGITAL_PROJECT3/assets/58561878/4614dff5-7677-4573-b137-6769251d189a">
 
 
