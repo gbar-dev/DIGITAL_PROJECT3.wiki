@@ -7,6 +7,5 @@ Une personne peut être identifiée soit directement (exemple: nom, prénom) ou 
 Il n'existe pas de variables au sein de notre base de données qui permettent d'identifier directement un individu car nous n'avons pas de variables spécifiant les caractéristiques des propriétaires.
 
 Pour chaque variable renseignée par l'utilisateur, il semble être difficile de retracer son identité car nous avons essentiellement des variables traitant des caractéristiques d'un logement.
-
-
+ 
 
